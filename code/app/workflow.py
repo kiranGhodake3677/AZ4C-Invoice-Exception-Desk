@@ -153,7 +153,7 @@ def _run_specialists(state: WorkflowState) -> dict[str, Any]:
 
     # Each agent gets its own DB connections and calls its own read-only tools.
     # ThreadPoolExecutor makes the selected specialists independent and concurrent.
-    with ThreadPoolExecutor(max_workers=min(7, len(selected))) as pool:
+    with ThreadPoolExecutor(max_workers=min(3, len(selected))) as pool:
         jobs = {
             pool.submit(run_agent, name, invoice_id, data_dir, _router(state)): name
             for name in selected
