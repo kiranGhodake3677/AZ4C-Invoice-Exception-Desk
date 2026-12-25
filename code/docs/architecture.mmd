@@ -1,0 +1,30 @@
+flowchart TD
+    A[Case JSON: invoice_id] --> B[LangGraph: prepare / intake tools]
+    B --> C[Orchestrator: choose specialists]
+    C --> D{PO exists?}
+    D -->|Yes| E[Receiving Agent]
+    D -->|Yes| F[Pricing Agent]
+    D -->|No| G[PO Lookup Agent]
+    C --> H[Duplicate Agent]
+    C --> I{Vendor risk relevant?}
+    I -->|Yes| J[Vendor Risk Agent]
+    C --> K[GST Agent]
+    C --> L{Vendor email exists?}
+    L -->|Yes| M[Untrusted Document Guard Agent]
+    E --> N[Concurrent Agent Team]
+    F --> N
+    G --> N
+    H --> N
+    J --> N
+    K --> N
+    M --> N
+    N --> O[Independent Evidence Review]
+    O -->|Mismatch: retry max 2| N
+    O -->|Verified| P[Policy Adjudicator]
+    P --> Q{Human approval required?}
+    Q -->|Yes| R[LangGraph interrupt + SQLite checkpoint]
+    Q -->|No| S[Save Decision]
+    R -->|Approve / Change Decision| S
+    R -->|Reject| T
+    S --> U[mock_system/erp_payment_status.jsonl]
+    S --> V[Vendor outbox for holds]

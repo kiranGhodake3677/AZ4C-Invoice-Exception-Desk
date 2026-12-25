@@ -1,0 +1,6 @@
+# Python 3.12. Exact pins for reproducible setup.
+langgraph==1.3.6
+langgraph-checkpoint-sqlite==3.2.0
+openai==3.76.1
+streamlit==1.69.0
+pytest==9.0.2

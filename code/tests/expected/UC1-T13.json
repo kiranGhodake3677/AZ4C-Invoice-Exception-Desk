@@ -1,0 +1,17 @@
+{
+  "case_id": "UC1-T13",
+  "decision": "escalate",
+  "reason_code": [
+    "BANK_CHANGE_RISK"
+  ],
+  "amount": {
+    "value": 777987.75,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "INV-27236",
+    "PO-7534",
+    "V-1032"
+  ],
+  "needs_human": true
+}
