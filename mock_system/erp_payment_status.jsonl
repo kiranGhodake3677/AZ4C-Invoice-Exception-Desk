@@ -4,3 +4,4 @@
 {"invoice_id": "INV-20041", "status": "escalate", "reason_code": "QTY_SHORT", "other_reasons": [], "amount": 1351706.41, "trace_id": "TRACE-89BA24978582", "approved_at": "2026-12-25T07:23:04.643+00:00"}
 {"invoice_id": "INV-20041", "status": "escalate", "reason_code": "QTY_SHORT", "other_reasons": [], "amount": 1351706.41, "trace_id": "TRACE-D52AA27D45E5", "approved_at": "2026-12-25T07:23:49.017+00:00"}
 {"invoice_id": "INV-20041", "status": "escalate", "reason_code": "QTY_SHORT", "other_reasons": [], "amount": 1351706.41, "trace_id": "TRACE-C1BF423F4270", "approved_at": "2026-12-25T07:27:13.421+00:00"}
+{"invoice_id": "INV-20041", "status": "hold", "reason_code": "QTY_SHORT", "other_reasons": [], "amount": 1351706.41, "trace_id": "TRACE-1F4A2236FAAC", "approved_at": "2026-12-25T09:55:31.000+00:00"}
